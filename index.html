@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Wifee Ji 💗</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    color:#694f60;
+    background:#fff5fa;
+    overflow-x:hidden;
+}
+
+button{
+    font:inherit;
+}
+
+.bg{
+    position:fixed;
+    inset:0;
+    z-index:-5;
+    background:
+    radial-gradient(circle at 10% 10%,#ffd6e8 0,transparent 30%),
+    radial-gradient(circle at 90% 20%,#ddd3ff 0,transparent 30%),
+    radial-gradient(circle at 50% 100%,#ffe8bd 0,transparent 35%),
+    #fff8fc;
+}
+
+.particle{
+    position:fixed;
+    bottom:-30px;
+    pointer-events:none;
+    animation:floatUp linear forwards;
+    z-index:500;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) rotate(0);
+        opacity:0;
+    }
+    15%{opacity:1;}
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+.nav{
+    position:fixed;
+    top:12px;
+    left:50%;
+    transform:translateX(-50%);
+    width:min(900px,calc(100% - 20px));
+    padding:8px;
+    display:flex;
+    justify-content:center;
+    gap:5px;
+    overflow-x:auto;
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(18px);
+    border:1px solid white;
+    border-radius:50px;
+    box-shadow:0 10px 35px rgba(100,60,90,.12);
+    z-index:1000;
+}
+
+.nav::-webkit-scrollbar{
+    display:none;
+}
+
+.nav button{
+    border:0;
+    background:transparent;
+    padding:9px 13px;
+    border-radius:30px;
+    color:#79596d;
+    cursor:pointer;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+.nav button:hover{
+    background:white;
+}
+
+section{
+    min-height:100vh;
+    padding:110px 16px 70px;
+    display:flex;
+    align-items:center;
+}
+
+.container{
+    width:min(1050px,100%);
+    margin:auto;
+}
+
+.hero{
+    text-align:center;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 15px;
+    background:rgba(255,255,255,.75);
+    border:1px solid white;
+    border-radius:30px;
+    color:#a45678;
+    font-size:11px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-style:italic;
+    color:#c45d89;
+    font-size:clamp(55px,14vw,120px);
+    line-height:1.05;
+    margin-bottom:18px;
+}
+
+.hero h2{
+    font-size:clamp(20px,4vw,30px);
+    line-height:1.5;
+    margin-bottom:14px;
+}
+
+.hero p{
+    width:min(650px,100%);
+    margin:auto;
+    line-height:1.8;
+    font-size:15px;
+}
+
+.main-btn{
+    border:0;
+    margin-top:25px;
+    padding:14px 23px;
+    border-radius:50px;
+    color:white;
+    background:linear-gradient(135deg,#ef8db7,#a997e8);
+    box-shadow:0 15px 35px rgba(180,90,140,.25);
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.main-btn:hover{
+    transform:translateY(-4px);
+}
+
+.main-btn:active{
+    transform:scale(.95);
+}
+
+
+/* PANDA */
+
+.panda{
+    width:210px;
+    height:205px;
+    margin:40px auto 0;
+    position:relative;
+    animation:pandaFloat 3s ease-in-out infinite;
+}
+
+@keyframes pandaFloat{
+    50%{transform:translateY(-10px);}
+}
+
+.panda-body{
+    position:absolute;
+    width:145px;
+    height:145px;
+    left:33px;
+    top:20px;
+    background:white;
+    border-radius:50%;
+    box-shadow:0 18px 40px rgba(60,45,60,.14);
+}
+
+.ear{
+    position:absolute;
+    width:48px;
+    height:48px;
+    top:-12px;
+    background:#4d4149;
+    border-radius:50%;
+}
+
+.ear.left{left:0;}
+.ear.right{right:0;}
+
+.eye{
+    position:absolute;
+    top:45px;
+    width:25px;
+    height:33px;
+    background:#4d4149;
+    border-radius:50%;
+}
+
+.eye.left{left:32px;}
+.eye.right{right:32px;}
+
+.eye:after{
+    content:"";
+    position:absolute;
+    width:7px;
+    height:9px;
+    background:white;
+    border-radius:50%;
+    top:5px;
+    left:5px;
+}
+
+.blush{
+    position:absolute;
+    top:78px;
+    width:23px;
+    height:11px;
+    background:#ffafca;
+    border-radius:50%;
+    opacity:.75;
+}
+
+.blush.left{left:13px;}
+.blush.right{right:13px;}
+
+.nose{
+    position:absolute;
+    top:78px;
+    left:65px;
+    width:15px;
+    height:10px;
+    background:#4d4149;
+    border-radius:50%;
+}
+
+.mouth{
+    position:absolute;
+    top:84px;
+    left:62px;
+    width:21px;
+    height:11px;
+    border-bottom:3px solid #4d4149;
+    border-radius:50%;
+}
+
+.blanket{
+    position:absolute;
+    width:185px;
+    height:82px;
+    left:12px;
+    bottom:0;
+    background:linear-gradient(135deg,#d8c7ff,#f4b5d5);
+    border-radius:60px 60px 25px 25px;
+    z-index:-1;
+}
+
+
+/* CARDS */
+
+.card{
+    background:rgba(255,255,255,.68);
+    border:1px solid rgba(255,255,255,.95);
+    backdrop-filter:blur(18px);
+    box-shadow:0 15px 50px rgba(120,75,100,.09);
+    border-radius:30px;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.heading h2{
+    font-family:Georgia,serif;
+    font-style:italic;
+    font-size:clamp(34px,7vw,62px);
+    line-height:1.2;
+    color:#bd5d87;
+    margin-bottom:10px;
+}
+
+.heading p{
+    line-height:1.7;
+    opacity:.75;
+}
+
+
+/* CARE */
+
+.status{
+    width:min(700px,100%);
+    margin:0 auto 20px;
+    padding:25px 18px;
+    text-align:center;
+}
+
+.status-icon{
+    font-size:50px;
+}
+
+.status h3{
+    margin:8px 0;
+    color:#925570;
+}
+
+.status p{
+    white-space:pre-line;
+    line-height:1.8;
+    font-size:14px;
+}
+
+.care-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+}
+
+.care{
+    border:1px solid white;
+    border-radius:25px;
+    padding:23px 10px;
+    min-width:0;
+    background:rgba(255,255,255,.65);
+    color:#705368;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.care:hover{
+    transform:translateY(-6px);
+    background:white;
+}
+
+.care-icon{
+    display:block;
+    font-size:38px;
+    margin-bottom:9px;
+}
+
+.care strong{
+    display:block;
+    font-size:14px;
+}
+
+.care small{
+    display:block;
+    margin-top:6px;
+    line-height:1.4;
+    opacity:.6;
+    font-size:10px;
+}
+
+
+/* MOOD */
+
+.mood{
+    display:none;
+    margin:22px auto 0;
+    width:min(680px,100%);
+    padding:25px 16px;
+    text-align:center;
+}
+
+.mood.show{
+    display:block;
+}
+
+.mood h3{
+    color:#955875;
+    margin-bottom:15px;
+}
+
+.mood-options{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.mood-btn{
+    width:55px;
+    height:55px;
+    border:0;
+    border-radius:50%;
+    background:white;
+    font-size:27px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.mood-btn:hover{
+    transform:scale(1.1);
+}
+
+#moodResult{
+    margin-top:15px;
+    line-height:1.6;
+    font-weight:bold;
+    color:#a15b7b;
+}
+
+
+/* HUG */
+
+.hug-section{
+    text-align:center;
+}
+
+.hug{
+    font-size:clamp(75px,18vw,120px);
+    cursor:pointer;
+    animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1);}
+    15%{transform:scale(1.15);}
+    30%{transform:scale(1);}
+    45%{transform:scale(1.1);}
+}
+
+.meter{
+    width:min(520px,90%);
+    height:16px;
+    margin:25px auto 10px;
+    border-radius:30px;
+    overflow:hidden;
+    background:#eadde5;
+}
+
+.fill{
+    width:0;
+    height:100%;
+    background:linear-gradient(90deg,#ff9fc6,#ae9ae8);
+    transition:.5s;
+}
+
+#hugText{
+    font-weight:bold;
+    color:#9d587a;
+}
+
+
+/* RELAX */
+
+.relax{
+    width:min(700px,100%);
+    margin:auto;
+    padding:35px 18px;
+    text-align:center;
+}
+
+.breath{
+    width:180px;
+    height:180px;
+    margin:20px auto 25px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:radial-gradient(circle,#ffe0ee,#ddd2ff);
+    box-shadow:0 0 0 20px rgba(255,255,255,.3);
+    animation:breathe 5s ease-in-out infinite;
+}
+
+@keyframes breathe{
+    0%,100%{transform:scale(.82);}
+    50%{transform:scale(1.08);}
+}
+
+.relax p{
+    line-height:1.9;
+}
+
+
+/* SECRET */
+
+.secret{
+    width:min(720px,100%);
+    margin:auto;
+    padding:35px 20px;
+    text-align:center;
+}
+
+.lock{
+    font-size:70px;
+    animation:lockFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes lockFloat{
+    50%{transform:translateY(-8px);}
+}
+
+.secret-message{
+    display:none;
+    margin-top:25px;
+}
+
+.secret-message.show{
+    display:block;
+    animation:appear .6s ease;
+}
+
+.secret-message h3{
+    font-family:Georgia,serif;
+    font-style:italic;
+    font-size:clamp(30px,7vw,50px);
+    color:#c15e89;
+    margin-bottom:15px;
+}
+
+.secret-message p{
+    line-height:1.9;
+    font-size:15px;
+}
+
+
+/* OVERLAY */
+
+.overlay{
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px;
+    background:rgba(255,243,249,.84);
+    backdrop-filter:blur(20px);
+    opacity:0;
+    pointer-events:none;
+    transition:.4s;
+}
+
+.overlay.open{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.overlay-card{
+    width:min(500px,100%);
+    padding:35px 20px;
+    text-align:center;
+    border-radius:35px;
+    background:rgba(255,255,255,.92);
+    box-shadow:0 25px 80px rgba(100,60,90,.2);
+    transform:scale(.88);
+    transition:.4s;
+}
+
+.overlay.open .overlay-card{
+    transform:scale(1);
+}
+
+.overlay-icon{
+    font-size:70px;
+}
+
+.overlay h2{
+    font-family:Georgia,serif;
+    font-style:italic;
+    color:#bf5c87;
+    font-size:clamp(32px,8vw,52px);
+    margin:10px 0;
+}
+
+.overlay p{
+    white-space:pre-line;
+    line-height:1.8;
+}
+
+
+/* TOAST */
+
+.toast{
+    position:fixed;
+    left:50%;
+    bottom:20px;
+    transform:translate(-50%,120px);
+    z-index:3000;
+    padding:12px 20px;
+    border-radius:50px;
+    background:#4b3945;
+    color:white;
+    font-size:13px;
+    transition:.4s;
+}
+
+.toast.show{
+    transform:translate(-50%,0);
+}
+
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:20px 15px 45px;
+    color:#9b7187;
+    font-size:13px;
+    line-height:1.7;
+}
+
+
+/* ANIMATION */
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .nav{
+        justify-content:flex-start;
+    }
+
+    .nav button{
+        font-size:10px;
+        padding:8px 10px;
+    }
+
+    .care-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:10px;
+    }
+
+    .care{
+        min-height:125px;
+    }
+
+    .care-icon{
+        font-size:34px;
+    }
+
+}
+
+@media(max-width:380px){
+
+    section{
+        padding-left:12px;
+        padding-right:12px;
+    }
+
+    .care{
+        padding:20px 7px;
+    }
+
+    .care strong{
+        font-size:12px;
+    }
+
+}
+</style>
+</head>
+
+
+<body>
+
+<div class="bg"></div>
+
+
+<!-- NAV -->
+
+<nav class="nav">
+    <button onclick="go('home')">🏠 Home</button>
+    <button onclick="go('care')">💗 Care</button>
+    <button onclick="go('hug')">🫂 Hug</button>
+    <button onclick="go('relax')">☁️ Relax</button>
+    <button onclick="go('secret')">💌 Letter</button>
+</nav>
+
+
+<!-- HOME -->
+
+<section id="home">
+
+<div class="container hero">
+
+    <div class="badge">
+        🌷 MADE WITH LOVE BY YOUR HUSBAND
+    </div>
+
+    <h1>
+        Meri Wifee Ji 💗
+    </h1>
+
+    <h2>
+        Aaj bas aapko
+        <span style="color:#c15d89">
+            araam karna hai
+        </span>
+        🧸
+    </h2>
+
+    <p>
+        Aapko aaj kuch bhi prove karne ki zarurat nahi hai.
+        Thoda rest kijiye, comfortable rahiye,
+        aur apne husband ko aapki care karne dijiye. 🥺❤️
+    </p>
+
+    <button class="main-btn" onclick="go('care')">
+        💗 Care Mode Start Kijiye
+    </button>
+
+
+    <div class="panda">
+
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+
+        <div class="panda-body">
+
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+
+            <div class="blush left"></div>
+            <div class="blush right"></div>
+
+            <div class="nose"></div>
+            <div class="mouth"></div>
+
+        </div>
+
+        <div class="blanket"></div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CARE -->
+
+<section id="care">
+
+<div class="container">
+
+    <div class="heading">
+
+        <div class="badge">
+            💗 INTERACTIVE CARE MODE
+        </div>
+
+        <h2>
+            Aapko kya chahiye?
+        </h2>
+
+        <p>
+            Jo bhi aapko comfortable lage,
+            bas woh choose kijiye. 🌷
+        </p>
+
+    </div>
+
+
+    <div class="status card">
+
+        <div class="status-icon" id="statusIcon">
+            🧸
+        </div>
+
+        <h3 id="statusTitle">
+            Care Mode Ready
+        </h3>
+
+        <p id="statusText">
+            Aap bas ek option choose kijiye,
+            baaki care aapke husband ki taraf se. ❤️
+        </p>
+
+    </div>
+
+
+    <div class="care-grid">
+
+        <button class="care" onclick="care('rest')">
+            <span class="care-icon">🛌</span>
+            <strong>Rest Mode</strong>
+            <small>Aaj thoda extra rest kijiye</small>
+        </button>
+
+        <button class="care" onclick="care('cozy')">
+            <span class="care-icon">🧸</span>
+            <strong>Cozy Mode</strong>
+            <small>Blanket + pillow + comfort</small>
+        </button>
+
+        <button class="care" onclick="care('warm')">
+            <span class="care-icon">🌷</span>
+            <strong>Comfort Mode</strong>
+            <small>Aaram se cozy rahiye</small>
+        </button>
+
+        <button class="care" onclick="care('water')">
+            <span class="care-icon">💧</span>
+            <strong>Water Reminder</strong>
+            <small>Agar paas ho toh thoda paani</small>
+        </button>
+
+        <button class="care" onclick="care('calm')">
+            <span class="care-icon">☁️</span>
+            <strong>Calm Mode</strong>
+            <small>Bas thoda peaceful time</small>
+        </button>
+
+        <button class="care" onclick="openMood()">
+            <span class="care-icon">🌸</span>
+            <strong>Mood Check</strong>
+            <small>Aapka mood kaisa hai?</small>
+        </button>
+
+    </div>
+
+
+    <div class="mood card" id="moodBox">
+
+        <h3>
+            🌷 Aaj aap kaisa feel kar rahi hain?
+        </h3>
+
+        <div class="mood-options">
+
+            <button class="mood-btn"
+                onclick="mood('🥺','Aapko thoda extra pyaar aur comfort chahiye.')">
+                🥺
+            </button>
+
+            <button class="mood-btn"
+                onclick="mood('😴','Aapko bas araam aur sleep mode chahiye.')">
+                😴
+            </button>
+
+            <button class="mood-btn"
+                onclick="mood('😌','Aapko bas thoda peaceful time chahiye.')">
+                😌
+            </button>
+
+            <button class="mood-btn"
+                onclick="mood('😊','Aap theek feel kar rahi hain. Ye sunkar husband happy hai. ❤️')">
+                😊
+            </button>
+
+            <button class="mood-btn"
+                onclick="mood('🧸','Aapko extra cozy care chahiye. Husband present! 🫂')">
+                🧸
+            </button>
+
+        </div>
+
+        <p id="moodResult"></p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- HUG -->
+
+<section id="hug">
+
+<div class="container hug-section">
+
+    <div class="heading">
+
+        <div class="badge">
+            🫂 HUSBAND'S HUG DEPARTMENT
+        </div>
+
+        <h2>
+            Aapko hug chahiye?
+        </h2>
+
+        <p>
+            Screen par hug ko tap kijiye...
+            husband ki taraf se virtual hug aa raha hai. 🥺❤️
+        </p>
+
+    </div>
+
+
+    <div class="hug" onclick="hug()">
+        🫂
+    </div>
+
+
+    <div class="meter">
+        <div class="fill" id="hugFill"></div>
+    </div>
+
+    <p id="hugText">
+        Hug level: 0%
+    </p>
+
+
+    <button class="main-btn" onclick="hug()">
+        🫂 Ek Tight Hug
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- RELAX -->
+
+<section id="relax">
+
+<div class="container">
+
+    <div class="heading">
+
+        <div class="badge">
+            ☁️ PEACEFUL CORNER
+        </div>
+
+        <h2>
+            Thoda sa relax kijiye
+        </h2>
+
+        <p>
+            Abhi kisi cheez ki jaldi nahi hai. 🌷
+        </p>
+
+    </div>
+
+
+    <div class="relax card">
+
+        <div class="breath">
+            🌸
+        </div>
+
+        <p>
+            Dheere se saans lijiye... 🌷
+            <br><br>
+
+            Aur dheere se chhodiye... ☁️
+            <br><br>
+
+            Bas ek minute apne liye.
+            Aap deserve karti hain ye peaceful moment. ❤️
+        </p>
+
+        <button class="main-btn" onclick="calm()">
+            ☁️ Calm Mode
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- SECRET -->
+
+<section id="secret">
+
+<div class="container">
+
+    <div class="secret card">
+
+        <div class="lock" id="lock">
+            🔒
+        </div>
+
+        <div class="heading">
+
+            <div class="badge">
+                💌 ONLY FOR MY WIFEE JI
+            </div>
+
+            <h2>
+                Husband ka secret letter
+            </h2>
+
+            <p>
+                Iske andar ek chhoti si baat hai...
+            </p>
+
+        </div>
+
+
+        <button class="main-btn"
+                id="unlock"
+                onclick="unlock()">
+
+            🔓 Letter Kholiye
+
+        </button>
+
+
+        <div class="secret-message"
+             id="secretMessage">
+
+            <h3>
+                Meree pyaaree Wifee Ji... 🥺❤️
+            </h3>
+
+            <p>
+
+                Aaj aapko bas apna khayal rakhna hai meraa pyaare bachha.
+
+                <br><br>
+
+                Agar thakaan ho toh rest kijiye.
+                aaur meraa bachha time to time pani peejiyeega oaky darling😘😘😘
+                and gusssa aaye to sara mujhpe kijiyga hn babyy🤭🤭
+                mera pyaara bachha me hamesa aapke pass hu babyyy aaur hamesa rahunga😘😘😘
+                meree pyaree wifee jii bilkul maat roiyeega hn mera pyaara bachha😘😘😘😘
+                babyy i love you merii jaan pata nahi kab aainkhe lag gaya babyy raath ko😢😢
+                i loveeeeeeeeee youuuuuuuuuuuuuuuuuuuuuuu soooooooooooooooooooooooooooooo muchhhhhhhhhhhhhhhhhhhh mereeeeeee pyaareeee wifeeeeeeeeee jiiiiiii😘😘😘😘😘😘😘😘😘😘💋💋💋💋💋💋
+                ummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahhhhhhhhhhhhhhhhhhhhhhhhhhhh💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋💋
+
+
+                <br><br>
+
+              aaur hug chahiye...
+
+                <br><br>
+
+                Toh kuch bolne ki bhi zarurat nahi hai.
+                Bas 🫂 bhej dijiye.
+
+                <br><br>
+
+                Aap mere liye bohot special hain,
+                isliye aapki care karna
+                mere liye koi responsibility nahi...
+
+                <br>
+
+                <strong>
+                    ye toh meri favourite duty hai. 🥺💗
+                </strong>
+
+                <br><br>
+
+                Aaj thoda extra rest,
+                thoda extra comfort,
+                aur bohoooot zyadaaaaa extra pyaar.
+
+                <br><br>
+
+                <strong>
+                    Hamesaaa smile karte rahiyeeega meraaa pyaaraa bachaa💋💋💋💋
+            
+                </strong>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- OVERLAY -->
+
+<div class="overlay" id="overlay">
+
+    <div class="overlay-card">
+
+        <div class="overlay-icon" id="overlayIcon">
+            💗
+        </div>
+
+        <h2 id="overlayTitle">
+            Care Activated
+        </h2>
+
+        <p id="overlayText">
+            Aapke liye comfort mode on hai. 🌷
+        </p>
+
+        <button class="main-btn"
+                onclick="closeOverlay()">
+
+            Acha ji 💗
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<div class="toast" id="toast">
+    💗 Care activated
+</div>
+
+
+<footer>
+
+    Made specially with lots of love ❤️
+    <br>
+    Aapke husband ki taraf se, sirf aapke liye. 🧸🌷
+
+    <br><br>
+
+    Cozy Care Room • Husband Edition 💗
+
+</footer>
+
+
+<script>
+
+function go(id){
+
+    const element=document.getElementById(id);
+
+    if(element){
+        element.scrollIntoView({
+            behavior:"smooth",
+            block:"start"
+        });
+    }
+}
+
+
+/* FLOATING HEARTS */
+
+const particles=[
+    "💗","🌸","✨","♡","🌷","☁️","🫶"
+];
+
+function particle(){
+
+    const p=document.createElement("div");
+
+    p.className="particle";
+
+    p.textContent=
+        particles[
+            Math.floor(
+                Math.random()*particles.length
+            )
+        ];
+
+    p.style.left=
+        Math.random()*100+"vw";
+
+    p.style.fontSize=
+        (12+Math.random()*16)+"px";
+
+    p.style.animationDuration=
+        (6+Math.random()*7)+"s";
+
+    document.body.appendChild(p);
+
+    setTimeout(
+        ()=>p.remove(),
+        14000
+    );
+}
+
+setInterval(particle,850);
+
+
+/* CARE */
+
+const careData={
+
+    rest:{
+        icon:"🛌",
+        title:"Rest Mode Activated",
+        text:
+        "Aaj aapko bas araam karna hai. 🌷\n\n"+
+        "Jo cheez baad mein ho sakti hai,\n"+
+        "use baad mein hi karenge.\n\n"+
+        "Abhi aap comfortable rahiye. 🧸"
+    },
+
+    cozy:{
+        icon:"🧸",
+        title:"Maximum Cozy Mode",
+        text:
+        "Blanket ready? 🧸\n"+
+        "Pillow ready? ☁️\n"+
+        "Comfort ready? 💗\n\n"+
+        "Aap officially Cozy Mode mein hain."
+    },
+
+    warm:{
+        icon:"🌷",
+        title:"Comfort Mode Activated",
+        text:
+        "Aap apne comfort ke hisaab se cozy rahiye. 🌸\n\n"+
+        "Aaj aapko extra care milni chahiye.\n"+
+        "Aur husband ki taraf se woh already active hai. ❤️"
+    },
+
+    water:{
+        icon:"💧",
+        title:"Ek Chhota Reminder",
+        text:
+        "Agar paas mein paani hai,\n"+
+        "toh thoda sa pee lijiye. 💧\n\n"+
+        "Bas gentle reminder hai,\n"+
+        "koi pressure nahi. ❤️"
+    },
+
+    calm:{
+        icon:"☁️",
+        title:"Calm Mode Activated",
+        text:
+        "Dheere se saans lijiye... 🌷\n\n"+
+        "Aur dheere se chhodiye... ☁️\n\n"+
+        "Aaj bas thoda slow rehna hai."
+    }
+
+};
+
+
+function care(type){
+
+    const data=careData[type];
+
+    if(!data)return;
+
+    document.getElementById("statusIcon")
+        .textContent=data.icon;
+
+    document.getElementById("statusTitle")
+        .textContent=data.title;
+
+    document.getElementById("statusText")
+        .textContent=data.text;
+
+    show(
+        data.icon,
+        data.title,
+        data.text
+    );
+
+    burst();
+
+}
+
+
+/* MOOD */
+
+function openMood(){
+
+    const box=
+        document.getElementById("moodBox");
+
+    box.classList.add("show");
+
+    box.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+
+    burst();
+}
+
+
+function mood(icon,text){
+
+    document.getElementById("moodResult")
+        .textContent=
+        icon+" "+text;
+
+    burst();
+}
+
+
+/* HUG */
+
+let hugLevel=0;
+
+function hug(){
+
+    hugLevel+=20;
+
+    if(hugLevel>100)
+        hugLevel=100;
+
+    document.getElementById("hugFill")
+        .style.width=hugLevel+"%";
+
+    document.getElementById("hugText")
+        .textContent=
+        "Hug level: "+hugLevel+"%";
+
+    burst();
+
+    if(hugLevel===100){
+
+        show(
+            "🫂",
+            "GIANT HUG DELIVERED!",
+            "Aapke husband ki taraf se ek bohottt tight virtual hug. 🫂❤️\n\n"+
+            "Thoda aur cozy ho jaiye mere pyaaree Wifee Ji. 🧸"
+        );
+
+        hugLevel=0;
+
+        setTimeout(()=>{
+
+            document.getElementById("hugFill")
+                .style.width="0%";
+
+            document.getElementById("hugText")
+                .textContent=
+                "Hug level: 0%";
+
+        },1200);
+    }
+}
+
+
+/* CALM */
+
+function calm(){
+
+    show(
+        "☁️",
+        "Calm Mode",
+        "Dheere se saans lijiye... 🌸\n\n"+
+        "Thoda hold kijiye...\n\n"+
+        "Aur dheere se chhodiye... ☁️\n\n"+
+        "Aapko kahin rush karne ki zarurat nahi hai. ❤️"
+    );
+
+    burst();
+}
+
+
+/* OVERLAY */
+
+function show(icon,title,text){
+
+    document.getElementById("overlayIcon")
+        .textContent=icon;
+
+    document.getElementById("overlayTitle")
+        .textContent=title;
+
+    document.getElementById("overlayText")
+        .textContent=text;
+
+    document.getElementById("overlay")
+        .classList.add("open");
+}
+
+
+function closeOverlay(){
+
+    document.getElementById("overlay")
+        .classList.remove("open");
+}
+
+
+document.getElementById("overlay")
+.addEventListener("click",function(e){
+
+    if(e.target===this){
+        closeOverlay();
+    }
+
+});
+
+
+/* SECRET */
+
+let opened=false;
+
+function unlock(){
+
+    if(opened)return;
+
+    opened=true;
+
+    document.getElementById("lock")
+        .textContent="💗";
+
+    document.getElementById("unlock")
+        .textContent="✨ Letter Opened";
+
+    document.getElementById("secretMessage")
+        .classList.add("show");
+
+    burstMany();
+
+    toast("💌 Husband ka secret letter open!");
+}
+
+
+/* PARTICLE BURST */
+
+function burst(){
+
+    for(let i=0;i<14;i++){
+
+        setTimeout(
+            particle,
+            i*60
+        );
+
+    }
+}
+
+
+function burstMany(){
+
+    for(let i=0;i<40;i++){
+
+        setTimeout(
+            particle,
+            i*55
+        );
+
+    }
+}
+
+
+/* TOAST */
+
+function toast(message){
+
+    const t=
+        document.getElementById("toast");
+
+    t.textContent=message;
+
+    t.classList.add("show");
+
+    setTimeout(
+        ()=>t.classList.remove("show"),
+        2300
+    );
+}
+
+
+/* ESCAPE */
+
+document.addEventListener(
+    "keydown",
+    function(e){
+
+        if(e.key==="Escape"){
+            closeOverlay();
+        }
+
+    }
+);
+
+
+/* INITIAL HEARTS */
+
+for(let i=0;i<7;i++){
+
+    setTimeout(
+        particle,
+        i*300
+    );
+
+}
+
+</script>
+
+</body>
+</html>
